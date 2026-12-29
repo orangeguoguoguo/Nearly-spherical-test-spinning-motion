@@ -1,6 +1,7 @@
 # Nearly Spherical Orbits in Kerr Spacetime
 
-This Mathematica package computes analytic corrections to spherical Kerr geodesics to linear order in the secondary's parallel spin. It provides trajectories in Mino time, frequency shifts, and two choices of reference geodesic at the innermost stable spherical orbit (ISSO).
+This repository accompanies the manuscript *Analytical Solutions for Nearly Spherical Orbits of Aligned Spinning Particle in Kerr
+Spacetime* by Guo, Jiayu and Zhang, Jiandong (in preparation). This Mathematica package computes analytic corrections to spherical Kerr geodesics to linear order in the secondary's parallel spin. It provides trajectories in Mino time, frequency shifts, and two choices of reference geodesic at the innermost stable spherical orbit (ISSO).
 
 ## Package
 
@@ -21,6 +22,6 @@ Install [KerrGeodesics](https://bhptoolkit.org/modules/KerrGeodesics/) from the 
 
 ## Software and references
 
-- We used [KerrGeodesics](https://doi.org/10.5281/zenodo.8108265) for the reference geodesics and [xAct](https://www.xact.es/) for symbolic calculations.
+- We used [KerrGeodesics](https://doi.org/10.5281/zenodo.8108265) for the reference geodesics and [xAct](https://www.xact.es/) for symbolic calculations. The numerical validation scripts were tested with KerrGeodesics 0.9.0.
 - The Fourier data in Fig. 1 were computed with [SpinSphericalOrbitsHamiltonJacobi.wl](https://github.com/gabriel-andres-piovano/spherical_inspiral_spinning_particle) from [Skoupý, Piovano, and Witzany (2025)](https://arxiv.org/abs/2506.20726).
 - The independent frequency-domain check uses [SpinningTrajectory.wl](Validation/DHFrequencyDomainValidation/Reference/SpinningTrajectory.wl) from [KerrSpinningFluxes](https://github.com/vskoupy/KerrSpinningFluxes) ([software](https://doi.org/10.5281/zenodo.21920899), [Skoupý 2026](https://arxiv.org/abs/2603.13482)). The bundled file retains its [MIT license](Validation/DHFrequencyDomainValidation/Reference/LICENSE).
